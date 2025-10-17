@@ -1,0 +1,60 @@
+export const MAPS = [
+  "Ascent",
+  "Bind",
+  "Haven",
+  "Split",
+  "Icebox",
+  "Breeze",
+  "Fracture",
+  "Pearl",
+  "Lotus",
+  "Sunset",
+  "Abyss",
+]
+
+export const AGENTS = [
+  "Jett",
+  "Reyna",
+  "Raze",
+  "Sage",
+  "Sova",
+  "Killjoy",
+  "Cypher",
+  "Viper",
+  "Omen",
+  "Brimstone",
+  "Phoenix",
+  "Skye",
+  "Yoru",
+  "Astra",
+  "KAY/O",
+  "Chamber",
+  "Neon",
+  "Fade",
+  "Harbor",
+  "Gekko",
+  "Deadlock",
+  "Iso",
+  "Clove",
+  "Vyse",
+]
+
+export const DRILL_MODES = [
+  "Range - Bots (Easy)",
+  "Range - Bots (Hard)",
+  "Range - Tracking",
+  "Range - Flick",
+  "Deathmatch",
+  "Team Deathmatch",
+  "Spike Practice",
+  "Custom Aim Routine",
+]
+
+export const GOAL_PRESETS = [
+  "Reach 250 ACS avg",
+  "Achieve 1.20 K/D avg",
+  "Hit 20% HS",
+  "Play 5 matches/week",
+  "Complete 3 drills/week",
+  "Custom...",
+]
